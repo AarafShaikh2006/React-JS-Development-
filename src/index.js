@@ -1,17 +1,28 @@
+// Import Area
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+
+//import {somenamedImport} from somelocation/someLibrary
+//import somedefaultImport from somelocation/someLibrary
+
+import { B } from './components/B';
+
+
+
+//you can define a react component using 2 technique
+// 1. function Component
+
+function A(props){ // we will recive a formal argument
+  let name='Aaraf'
+  let surname2='Shaikh'
+  // Every function return something
+  return <h1> A {name} {props.surname} -<B  surname={surname2}  /> </h1> // JSX 
+}
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+let sn='Mohammed'
+
+root.render(<A surname={sn} />);
+
